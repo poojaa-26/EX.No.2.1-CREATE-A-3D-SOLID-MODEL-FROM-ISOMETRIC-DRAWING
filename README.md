@@ -85,8 +85,8 @@ external.
 
 ## OUTPUT
 
-<img width="812" height="560" alt="Screenshot 2026-12-01 183726" src="https://github.com/user-attachments/assets/f86b1920-ec8c-4145-ad7b-af6e470a3382" />
 
+<img width="1011" height="707" alt="image" src="https://github.com/user-attachments/assets/ac66cea5-18b5-434a-87c3-a1a1d2d9e319" />
 
 
 <img width="812" height="560" alt="Screenshot 2026-12-01 183726" src="https://github.com/user-attachments/assets/0b630512-52c1-4aa3-af9a-ee295d6022ea" />
